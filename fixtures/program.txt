@@ -1,0 +1,5 @@
+edge(From:Lot, To:Lot, Across:Site)
+seed(From:Lot)
+reach(X) <- seed(X)
+reach(Y) <- reach(X), edge(X,Y,S)
+hold(Y,S) <- reach(Y), delivered(Y,S), complete(S), not checked_out(Y,S)

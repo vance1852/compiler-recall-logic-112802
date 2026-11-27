@@ -1,0 +1,114 @@
+{
+  "facts": [
+    [
+      "f1",
+      "seed",
+      "A"
+    ],
+    [
+      "f2",
+      "seed",
+      "B"
+    ],
+    [
+      "f3",
+      "edge",
+      "A",
+      "C",
+      "mix"
+    ],
+    [
+      "f4",
+      "edge",
+      "B",
+      "C",
+      "mix"
+    ],
+    [
+      "f5",
+      "edge",
+      "C",
+      "D",
+      "pack"
+    ],
+    [
+      "f6",
+      "edge",
+      "D",
+      "C",
+      "pack"
+    ],
+    [
+      "f7",
+      "delivered",
+      "D",
+      "north"
+    ],
+    [
+      "f8",
+      "delivered",
+      "D",
+      "south"
+    ],
+    [
+      "f9",
+      "complete",
+      "north"
+    ],
+    [
+      "f11",
+      "edge",
+      "B",
+      "E",
+      "pack"
+    ],
+    [
+      "f12",
+      "delivered",
+      "E",
+      "south"
+    ]
+  ],
+  "changes": [
+    [
+      "withdraw",
+      "f3"
+    ],
+    [
+      "withdraw",
+      "f4"
+    ],
+    [
+      "withdraw",
+      "f9"
+    ],
+    [
+      "put",
+      [
+        "f10",
+        "complete",
+        "south"
+      ]
+    ]
+  ],
+  "notices": [
+    [
+      "north",
+      "D",
+      "isolated"
+    ],
+    [
+      "south",
+      "D",
+      "queued"
+    ]
+  ],
+  "recheck": [
+    {
+      "site": "south",
+      "lot": "E",
+      "notice": "N7",
+      "stage": "queued"
+    }
+  ]
+}
